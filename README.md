@@ -34,8 +34,7 @@
 8.  [External terminology search](#8-external-terminology-search)
 9.  [Output and verification](#9-output-and-verification)
 10. [FAQ](#10-faq)
-11. [Known caveats](#11-known-caveats)
-12. [Citation](#citation)
+11. [Citation](#citation)
 
 ------------------------------------------------------------------------
 
@@ -505,27 +504,6 @@ print(len(list(onto.classes())), len(list(onto.individuals())),
                                                                    `config.json`.
   ----------------------------------------------------------------------------------------
 
-------------------------------------------------------------------------
-
-## 11. Known caveats
-
-1.  **Trailing separator required for `-c`**: file names are
-    concatenated as strings; `./templates` produces
-    `./templatestemplateAP.csv`.
-2.  **No `-n`, no output**: `-a`/`-o`/`-b` alone never produce an OWL
-    file.
-3.  **`-b` and `-s` are processed only when `-n` is present**.
-4.  **RDF/XML only**; no SHACL validation or alternative serialisations
-    in this script.
-5.  **Class and individual labels are stored with `lang="en"`** even
-    when the label is non-English.
-6.  **The dotted suffix in `$prop.Class` is only a hint**; the base
-    property name is used and targets come from cell values.
-7.  **Any `-s` value other than `bioportal` routes to MedPortal**.
-8.  **Parent resolution retries 50/100 passes** (100 for \>100 rows)
-    before failing on orphan classes.
-
-------------------------------------------------------------------------
 
 ## Citation
 
