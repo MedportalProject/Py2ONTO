@@ -367,7 +367,7 @@ ibd = o.onto.IBD
 symptom = o.onto.Symptom
 o.add_one_objectProperty(ibd, "hasSymptom", symptom)
 
-o.save("./demo_api.owl")
+o.save("./demo.owl")
 ```
 
 Main public methods:
