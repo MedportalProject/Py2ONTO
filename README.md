@@ -348,8 +348,8 @@ o.add_class("IBD", "Inflammatory bowel disease", o._classes["Disease"])
 
 # reuse an external canonical IRI (recommended)
 o.build_reused_class(
-    "MONDO_0000001", "disease", Thing,
-    iri="http://purl.obolibrary.org/obo/MONDO_0000001",
+    "test_0000001", "disease", Thing,
+    iri="http://purl.obolibrary.org/obo/test_0000001",
     source="MONDO",
 )
 
